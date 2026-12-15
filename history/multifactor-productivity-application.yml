@@ -1,7 +1,7 @@
 url: https://www.statcan.gc.ca/eng/consultation/2019/mpa
-status: down
-code: 404
-responseTime: 232
-lastUpdated: 2026-12-14T10:27:16.064Z
+status: up
+code: 200
+responseTime: 284
+lastUpdated: 2026-12-15T04:51:07.527Z
 startTime: 2023-11-24T00:07:22.509Z
 generator: Upptime <https://github.com/upptime/upptime>
