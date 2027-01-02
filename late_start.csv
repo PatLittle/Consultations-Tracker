@@ -1,4 +1,5 @@
 registration_number,title_en,start_date,end_date,status,owner_org
+C-ISC-1013,Indian Oil and Gas Regulation Amendments: Environment and Surface,2027-01-01,2028-05-31,P,isc-sac
 C202602,"REGDOC-3.1.1, Reporting Requirements for Nuclear Power Plants",2026-12-11,2027-01-11,P,cnsc-ccsn
 C202603,"REGDOC-3.1.2, Reporting Requirements, Volume I: Non-Power Reactor Class I Nuclear Facilities and Uranium Mines and Mills",2026-12-11,2027-01-11,P,cnsc-ccsn
 DFO20251113,Newfoundland and Labrador Aquatic Invasive Species (AIS) Advisory Committee,2026-12-01,2026-12-01,P,dfo-mpo
@@ -8,19 +9,19 @@ STC0000086,Share your thoughts: Portrait of Population Impact Assessment Reports
 C-DFO2611,Consultation on the potential listing of three Newfoundland and Labrador designatable units of Atlantic Salmon under the Species at Risk Act,2026-11-02,2027-01-29,P,dfo-mpo
 DFO20261102,Consultation on Listing of Quebec Atlantic Salmon populations,2026-11-02,2026-12-18,P,dfo-mpo
 C-20261026,Biodiversity Beyond National Jurisdiction Agreement implementation: marine protected area proposals,2026-11-01,2027-01-01,P,dfo-mpo
-DFO20251106,Fish and Fish Habitat Restoration Priorities for Lake Ontario,2026-10-31,2027-03-31,P,dfo-mpo
 DFO20251106-02,Fish and Fish Habitat Restoration Priorities for Manitoba Phase 2,2026-10-31,2027-03-31,P,dfo-mpo
+DFO20251106,Fish and Fish Habitat Restoration Priorities for Lake Ontario,2026-10-31,2027-03-31,P,dfo-mpo
 687,Electric Vehicle Safety,2026-10-30,2027-01-08,P,tc
 C-0000150,Public Consultation on the Renewal of the Management Plan for the Carillon Canal National Historic Site,2026-10-21,2026-11-21,P,pc
 C-2026-011,Changes to Customs Sufferance Warehouse Regulations with regards to timeframes and means for Warehouse Arrival Certification Message (WACM),2026-10-13,2027-08-01,P,cbsa-asfc
 C-0185,"Amendments to Directive No 11R3, Surplus Income Directive",2026-09-07,2026-10-07,P,ic
-C-2025-001,Administrative Monetary Penalty System Review,2026-09-01,2026-09-30,P,cbsa-asfc
 C-2026-012,Accessibility at the Canada Border Services Agency,2026-09-01,2026-10-01,P,cbsa-asfc
+C-2025-001,Administrative Monetary Penalty System Review,2026-09-01,2026-09-30,P,cbsa-asfc
 C-0285,Consultation on Revisions to the Framework Relating to Transfers and Subordinate Licensing of Spectrum Licences for Terrestrial Services,2026-08-27,2026-12-31,P,ic
 C-0000064,2026 Cross-Canada Official Languages Consultations,2026-06-22,2026-11-30,P,pch
 DFO20251107,Great Slave Lake Integrated Fisheries Management Plan,2026-06-01,2026-10-01,P,dfo-mpo
-C-0261,"Amendments to Superintendent's directives relating to cybersecurity guidelines, minimum requirements and measures for the Licensed Insolvency Trustee community",2026-03-02,2026-04-02,P,ic
 C-0256,"Amendments to Directive No 2R2, Joint Filing, and to various forms",2026-03-02,2026-04-02,P,ic
+C-0261,"Amendments to Superintendent's directives relating to cybersecurity guidelines, minimum requirements and measures for the Licensed Insolvency Trustee community",2026-03-02,2026-04-02,P,ic
 C-00000139,National Capital (NCR) Residency for judges of the Federal Court and Tax Court of Canada,2025-08-05,2025-09-26,P,jus
 C-00000117,"Consultation on Efficiencies, Legislative Amendments, and the Ongoing Impact of the COVID-19 Pandemic",2025-06-01,2027-03-31,P,jus
 C-0207,Consultation on CIPO's 2023-2024 client service standards,2023-03-27,2023-03-31,P,ic
